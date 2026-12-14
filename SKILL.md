@@ -7,6 +7,10 @@ description: Diagnose low disk space on macOS, identify safe cleanup candidates,
 
 For a space assessment, use [diagnosis](references/diagnosis.md) to measure
 the target volume and identify recoverable items. Keep diagnosis read-only.
+When the question is about the Storage settings categories themselves
+("macOS", "System Data", oversized app libraries such as Messages), use
+[system data](references/system-data.md) to map each category to real
+paths and check the usual large buckets.
 
 For authorized reclamation, use [cleanup](references/cleanup.md). Confirm
 the exact targets and recovery plan before deletion. Preserve user data
